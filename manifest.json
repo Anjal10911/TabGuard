@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "TabGuard",
+  "version": "1.0.0",
+  "description": "Prevent accidental tab closure by detecting unsaved text and offering recovery options",
+  "permissions": [
+    "storage",
+    "tabs",
+    "scripting",
+    "webRequest"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "TabGuard - Saved Text"
+  },
+  "options_page": "options.html",
+  "icons": {
+    "16": "icons/icon-16.svg",
+    "48": "icons/icon-48.svg",
+    "128": "icons/icon-128.svg"
+  }
+}

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TabGuard</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>TabGuard</h1>
+      <p class="subtitle">Recovered Text</p>
+    </header>
+
+    <div id="empty-state" class="empty-state">
+      <div class="empty-icon">📝</div>
+      <p>No saved text yet</p>
+      <p class="empty-hint">TabGuard will save text when you close a tab</p>
+    </div>
+
+    <div id="entries-container" class="entries-container"></div>
+
+    <footer class="footer">
+      <a href="options.html" class="settings-link" target="_blank">⚙️ Settings</a>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
